@@ -154,6 +154,10 @@
 
 - :investspec:`stormwater aggregate_areas_path` Watersheds can be obtained with the DelineateIt model.
 
+- :investspec:`stormwater target_projection_id`
+
+- :investspec:`stormwater target_pixelsize_id`
+
 
 结果解释
 ========

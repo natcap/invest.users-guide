@@ -122,6 +122,12 @@ Users may provide a polygon vector file outlining areas over which to aggregate 
 Data Needs
 ==========
 
+.. note:: All spatial inputs will be reprojected to match the projection of the input selected to define the Target Projection, which must have a projected coordinate system, *not* a geographic coordinate system (with units of degrees). By default, the Target Projection input is the Land Use/Land Cover raster.
+
+.. note:: Raster inputs may have different cell sizes, and they will be resampled to match the cell size of the selected Target Pixel Size input, which is, by default, the Land Use/Land Cover raster. Therefore, all model results will have the same cell size as the Target Pixel Size raster, though the projection units will match those of the Target Projection input.
+
+.. note:: If an AOI is provided, inputs will be clipped to its extent. If a Retention Radius is defined, the AOI's bounding box will be expanded by this distance prior to clipping.
+
 - :investspec:`stormwater workspace_dir`
 
 - :investspec:`stormwater results_suffix`
@@ -158,9 +164,15 @@ Data Needs
 
 - :investspec:`stormwater aggregate_areas_path` Watersheds can be obtained with the DelineateIt model.
 
+- :investspec:`stormwater target_projection_id`
+
+- :investspec:`stormwater target_pixelsize_id`
+
 
 Interpreting Results
 ====================
+
+The resolution of the output rasters will be the same as the resolution of the selected Target Pixel Size raster (converted to projection units of the Target Projection raster).
 
 Final Outputs
 ^^^^^^^^^^^^^

@@ -54,13 +54,12 @@ Dicotomía
 El núcleo dicotómico considera que todos los píxeles dentro de la distancia de búsqueda :math:`d_0` son igualmente accesibles al espacio verde.  Más formalmente: :math:`d_{0}` de un píxel con naturaleza para ser igualmente accesible.
 
 .. math::
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                1 & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} \gt d_0 \\
-                0 & \text{if} d_{ij} > d_0 \\
+                1 & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} > d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 
 .. figure:: ../en/urban_nature_access/kernel-dichotomy.png
@@ -83,12 +82,12 @@ Una función de decaimiento ponderada por la distancia, en la que es más probab
 
 .. math::
 
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                \frac{e^{-\frac{1}{2}\left ( \frac{d_{ij}}{d_0} \right )^2}-e^{-\frac{1}{2}}}{1-e^{-\frac{1}{2}}} & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} \gt d_0 \\
+                \frac{e^{-\frac{1}{2}\left ( \frac{d_{ij}}{d_0} \right )^2}-e^{-\frac{1}{2}}}{1-e^{-\frac{1}{2}}} & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} \gt d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 .. figure:: ../en/urban_nature_access/kernel-gaussian.png
         :align: center
@@ -102,12 +101,12 @@ Una función de decaimiento ponderada por la distancia, en la que es más probab
 
 .. math::
 
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                \frac{3}{4}\left(1-\left(\frac{d_{ij}}{d_{0}}\right)^{2}\right) & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} \gt d_0 \\
+                \frac{3}{4}\left(1-\left(\frac{d_{ij}}{d_{0}}\right)^{2}\right) & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} \gt d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 .. figure:: ../en/urban_nature_access/kernel-density.png
         :align: center
@@ -155,12 +154,12 @@ Más formalmente, la relación naturaleza urbana/población :math:`R_{j}` se def
 
 
 .. math::
-        \begin{align*}
+        \begin{aligned}
         R_j &= \left\{\begin{array}{lr}
-                \frac{S_j}{\sum_{k \in \left\{d_{jk} \leq d_0  \right\}} P_k \cdot f(d_{jk})} & \text{if} P_k \cdot f(d_{jk}) >= 1 \\
+                \frac{S_j}{\sum_{k \in \left\{d_{jk} \leq d_0  \right\}} P_k \cdot f(d_{jk})} & \text{if } P_k \cdot f(d_{jk}) >= 1 \\
                 S_j & \text{otherwise} \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 Donde:
 
@@ -252,7 +251,7 @@ Cuando :math:`SUP\_ DEM_i,cap} < 0` en cualquier píxel :math:`i`, indica que la
         Pund_{adm} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i} & \text{if} SUP\_DEM_{i,cap} < 0 \\
+                        P_{i} & \text{if } SUP\_DEM_{i,cap} < 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}
@@ -263,7 +262,7 @@ De manera similar, se aplica el mismo razonamiento para hallar el número de per
         Povr_{adm} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i} & \text{if} SUP\_DEM_{i,cap} > 0 \\
+                        P_{i} & \text{if } SUP\_DEM_{i,cap} > 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}
@@ -402,7 +401,7 @@ La población del grupo :math:`gn` que tiene un déficit de naturaleza urbana de
         Pund_{adm,gn} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i,gn} & \text{if} SUP\_DEM_{i,cap,gn} < 0 \\
+                        P_{i,gn} & \text{if } SUP\_DEM_{i,cap,gn} < 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}
@@ -419,7 +418,7 @@ La población del grupo :math:`gn` que tiene un excedente de naturaleza urbana d
         Povr_{adm,gn} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i,gn} & \text{if} SUP\_DEM_{i,cap,gn} > 0 \\
+                        P_{i,gn} & \text{if } SUP\_DEM_{i,cap,gn} > 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}

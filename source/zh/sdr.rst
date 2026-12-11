@@ -113,7 +113,7 @@ Renard 等，1997）。
 
 .. math::
 
-   \begin{align*}
+   \begin{aligned}
    m &=  \left\{\begin{array}{lr}
       0.2, & \text{where } \theta \leq 1\% \\
       0.3, & \text{where } 1\% < \theta \leq 3.5\% \\
@@ -123,7 +123,7 @@ Renard 等，1997）。
    \end{array}\right\} \\
    \\
    \beta &= \frac{\sin\theta / 0.0896}{3\sin\theta^{0.8} + 0.56}
-   \end{align*}
+   \end{aligned}
 
 泥沙输移比
 ^^^^^^^^^^^^^^^^^^^^^^^

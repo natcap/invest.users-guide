@@ -128,12 +128,12 @@ The dichotomous kernel considers all pixels within the search distance
 
 .. math::
 
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                1 & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} > d_0 \\
+                1 & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} > d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 
 .. figure:: ./urban_nature_access/kernel-dichotomy.png
@@ -148,12 +148,12 @@ A distance-weighted exponential decay function, where people are more likely to 
 
 .. math::
 
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                e^{(-d_{ij}/d_0)} & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} \gt d_0 \\
+                e^{(-d_{ij}/d_0)} & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} \gt d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 .. figure:: ./urban_nature_access/kernel-exponential.png
         :align: center
@@ -168,12 +168,12 @@ A distance-weighted exponential decay function, where people are more likely to 
 
   .. math::
 
-          \begin{align*}
+          \begin{aligned}
           f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                  d_{ij}^{(-\beta)} & \text{if} d_{ij} \leq d_0 \\
-                  0 & \text{if} d_{ij} \gt d_0 \\
+                  d_{ij}^{(-\beta)} & \text{if } d_{ij} \leq d_0 \\
+                  0 & \text{if } d_{ij} \gt d_0 \\
           \end{array}\right\} \\
-          \end{align*}
+          \end{aligned}
 
   .. figure:: ./urban_nature_access/kernel-power.png
           :align: center
@@ -189,12 +189,12 @@ likelihood decreasing according to a normal ("gaussian") distribution with a sig
 
 .. math::
 
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                \frac{e^{-\frac{1}{2}\left ( \frac{d_{ij}}{d_0} \right )^2}-e^{-\frac{1}{2}}}{1-e^{-\frac{1}{2}}} & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} \gt d_0 \\
+                \frac{e^{-\frac{1}{2}\left ( \frac{d_{ij}}{d_0} \right )^2}-e^{-\frac{1}{2}}}{1-e^{-\frac{1}{2}}} & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} \gt d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 .. figure:: ./urban_nature_access/kernel-gaussian.png
         :align: center
@@ -208,12 +208,12 @@ likelihood decreasing faster as distances appoach the search radius :math:`d_{0}
 
 .. math::
 
-        \begin{align*}
+        \begin{aligned}
         f(d_{ij}, d_0) &= \left\{\begin{array}{lr}
-                \frac{3}{4}\left(1-\left(\frac{d_{ij}}{d_{0}}\right)^{2}\right) & \text{if} d_{ij} \leq d_0 \\
-                0 & \text{if} d_{ij} \gt d_0 \\
+                \frac{3}{4}\left(1-\left(\frac{d_{ij}}{d_{0}}\right)^{2}\right) & \text{if } d_{ij} \leq d_0 \\
+                0 & \text{if } d_{ij} \gt d_0 \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 .. figure:: ./urban_nature_access/kernel-density.png
         :align: center
@@ -264,12 +264,12 @@ More formally, the urban nature/population ratio :math:`R_{j}` is
 defined as:
 
 .. math::
-        \begin{align*}
+        \begin{aligned}
         R_j &= \left\{\begin{array}{lr}
-                \frac{S_j}{\sum_{k \in \left\{d_{jk} \leq d_0  \right\}} P_k \cdot f(d_{jk})} & \text{if} P_k \cdot f(d_{jk}) >= 1 \\
+                \frac{S_j}{\sum_{k \in \left\{d_{jk} \leq d_0  \right\}} P_k \cdot f(d_{jk})} & \text{if } P_k \cdot f(d_{jk}) >= 1 \\
                 S_j & \text{otherwise} \\
         \end{array}\right\} \\
-        \end{align*}
+        \end{aligned}
 
 Where:
 
@@ -388,7 +388,7 @@ recommended urban nature :math:`g_{cap}`:
         Pund_{adm} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i} & \text{if} SUP\_DEM_{i,cap} < 0 \\
+                        P_{i} & \text{if } SUP\_DEM_{i,cap} < 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}
@@ -402,7 +402,7 @@ with an urban nature surplus in an administrative unit,
         Povr_{adm} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i} & \text{if} SUP\_DEM_{i,cap} > 0 \\
+                        P_{i} & \text{if } SUP\_DEM_{i,cap} > 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}
@@ -633,7 +633,7 @@ administrative unit :math:`adm` is given by:
         Pund_{adm,gn} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i,gn} & \text{if} SUP\_DEM_{i,cap,gn} < 0 \\
+                        P_{i,gn} & \text{if } SUP\_DEM_{i,cap,gn} < 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}
@@ -652,7 +652,7 @@ administrative unit :math:`adm` is given by:
         Povr_{adm,gn} = \sum_{i \in \{adm\}}
                 \left\{
                         \begin{array}{lr}
-                        P_{i,gn} & \text{if} SUP\_DEM_{i,cap,gn} > 0 \\
+                        P_{i,gn} & \text{if } SUP\_DEM_{i,cap,gn} > 0 \\
                         0 & \text{otherwise} \\
                         \end{array}
                 \right\}

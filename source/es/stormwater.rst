@@ -152,6 +152,10 @@ Necesidades de datos
 
 - :investspec:`stormwater aggregate_areas_path` Las cuencas hidrográficas pueden obtenerse con el modelo DelineateIt.
 
+- :investspec:`stormwater target_projection_id`
+
+- :investspec:`stormwater target_pixelsize_id`
+
 Interpretación de los resultados
 ================================
 
